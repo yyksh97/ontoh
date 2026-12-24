@@ -35,6 +35,7 @@
 - [회사소개](https://ontoh.co.kr/about.html): 비전·미션, 회사개요, 연혁, 특허·논문 요약, 협력 · 지원 기관
 - [소식 · 자료 > 공지 · 소식](https://ontoh.co.kr/news.html): 전시회 참가, 정책 개정 등 온토의 공지사항과 소식
 - [소식 · 자료 > 특허 · 논문](https://ontoh.co.kr/patents.html)
+- [소식 · 자료 > 업데이트 내역](https://ontoh.co.kr/updates.html): LOOKAT 버전별로 추가된 기능, 개선한 점, 고친 문제
 - [문의 · 도입 상담](https://ontoh.co.kr/contact.html)
 
 ## 소식

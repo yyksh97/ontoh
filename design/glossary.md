@@ -77,6 +77,7 @@ _같은 개념을 여러 이름으로 부르지 않도록 이 문서에서만 �
 | LOOKAT | `vision.html` | LOOKAT |
 | 온토케어 | `health.html` | Care · Health |
 | 기술·연구 | `patents.html` | Research · 기술연구 |
+| 업데이트 내역 | `updates.html` | Updates · 릴리스 노트 |
 | 문의 | `contact.html` | Contact · 문의하기 |
 | 도입 사례 | `references.html` | References · Case Studies |
 | 이용약관 | `terms.html` | Terms |

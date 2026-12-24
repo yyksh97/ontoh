@@ -223,6 +223,21 @@ git push origin main
 <div class="stat-number">10개소</div> <!-- 5개소 → 10개소 -->
 ```
 
+#### LOOKAT 업데이트 내역 추가
+`updates.html`(소식 · 자료 > 업데이트 내역)의 버전 목록은 `data/lookat-updates.json`에서 만듭니다.
+
+1. `data/lookat-updates.json` 맨 위에 새 버전 항목을 더합니다(최신이 먼저).
+2. `python3 scripts/build-updates.py`를 돌려 `updates.html`의 목록을 다시 만듭니다.
+3. 두 파일을 같이 커밋합니다. `python3 scripts/build-updates.py --check`로 페이지와 데이터가 맞는지 확인할 수 있습니다.
+
+```json
+{"version": "0.0.0", "date": "2026-01-10",
+ "summary": "이번 버전을 한 문장으로.",
+ "added": ["추가된 기능을 한 문장으로."], "improved": [], "fixed": []}
+```
+
+누구나 보는 페이지이므로 일반적인 기능 설명만 적습니다. 고객사·현장·카메라·장치·사람 이름, 주소(IP, URL, 이메일), 내부 서버 구성과 쓰는 제품 이름, 보안 문제의 구체 내용은 적지 않습니다. 날짜는 `YYYY-MM-DD` 또는 `YYYY-MM`입니다.
+
 ---
 
 ## 🎨 브랜드 가이드라인
