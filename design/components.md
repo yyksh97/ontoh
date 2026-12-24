@@ -344,6 +344,12 @@ _토큰 참조: [tokens.md](tokens.md) · 클래스 카탈로그: [CHECKLIST.md]
 - `.form-*` — 폼 전용
 - `.honeypot` — 스팸 방지 (숨김 필드)
 
+### updates.html
+- `.upd-ver` — 버전 번호 (28px · 800 · ink)
+- `.upd-kind` — 추가 · 개선 · 수정 · 최신 라벨 (`.is-added` · `.is-improved` · `.is-fixed` · `.is-latest`)
+- `.upd-points` — 버전별 항목 리스트 (헤어라인 divider · 사각 도트)
+- 목록 HTML 은 `data/lookat-updates.json` 에서 `scripts/build-updates.py` 로 생성 · 직접 고치지 말 것
+
 ---
 
 ## 진행 로그
